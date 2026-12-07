@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: sanskari-mcq-all-in-one
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot.py
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: OWNER_ID
+        sync: false
+      - key: ADMIN_IDS
+        sync: false
+      - key: DATA_DIR
+        value: /tmp/sanskari_mcq_all_data
